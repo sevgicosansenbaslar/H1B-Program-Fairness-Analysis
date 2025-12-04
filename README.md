@@ -1,7 +1,8 @@
 # H1B-Program-Fairness-Analysis
 This is a group project of Data Analytics with Python. This is made by Sevgi Cosan Senbaslar, Navya Bhatia, Shreya Goel and Rebeca Korman. This projects analyzes H1B certification trends, salaries, and job roles to reveal how fair and equitable the program is across industries.
-Analyzing Fairness and Wage Distribution in the H1B Visa Program
-Motivation:
+
+##Analyzing Fairness and Wage Distribution in the H1B Visa Program
+##Motivation:
 The H1B visa program is a crucial component of the U.S. labor market, allowing
 companies to hire foreign workers with high-level qualifications in fields such as
 technology, healthcare, and finance. However, opinions differ on whether the program is
